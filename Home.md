@@ -1,32 +1,5 @@
-
-Skip to content
-Skip to breadcrumbs
-Skip to header menu
-Skip to action menu
-Skip to quick search
-Linked Applications
-Spartez Products Documentation
-Spaces 
-Help
-Log in
-
-Products
-Contact us
-logo
-Quick Search
-Search
-Contents        
-Free Beta
-Installation
-Printing work item cards
-Print and configuration screens
-Synchronising physical and digital boards
-Security and Safety
-Release notes
-Agile Cards for VisualStudio Team Services / TFS
-Skip to end of metadata
-Installation
-Created by Bartek Gatz, last modified on Oct 13, 2016
+##Agile Cards for VisualStudio Team Services / TFS
+*Created by Bartek Gatz, last modified on Oct 13, 2016
 Agile Cards for VisualStudio Team Services is an extension hosted on Microsoft VisualStudio Marketplace and licensed through Azure subscription.
 Installation on cloud based VisualStudio Team Services
 In order to install Agile Cards on your cloud instance of VisualStudio Team Services log on to Microsoft VisualStudio Marketplace and navigate to the following address: https://marketplace.visualstudio.com/items?itemName=spartez.agile-cards.
