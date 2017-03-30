@@ -6,7 +6,8 @@ Skip to action menu
 Skip to quick search
 Linked Applications
 demo 1
-demo 2
+demo 4
+demo 3
 Spartez Products Documentation
 Spaces 
 Help
